@@ -1,0 +1,9 @@
+node_modules/
+.env
+uploads/
+
+test.js
+testChunk.js
+testSearch.js
+testTavily.js
+tt.js

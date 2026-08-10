@@ -1,0 +1,213 @@
+so lets start backend with basic so our first topic is internet
+
+
+WHAT IS INTERNET 
+
+
+IN SIMPLE WORD IF WE ARE DEFINE INTERNT :
+
+
+Internet duniya ka sab se bara network han jo millions aur billions computers, mobile phones, servers aur dusre devices ko ek dusre se connect krta hn taake wo informations share kr sake 
+
+In simple words :
+
+Internet = Bohat sare computers ka connection  
+
+
+REAL LIFE EXXAMPLE
+
+
+JUST IMAGINE aik city hn 
+
+us city main :
+
+school
+house 
+hospital
+bank 
+shopping mall
+etc
+
+sab roads ke through connected hn 
+
+agr roads na hon ton ? 
+
+koi kisi ke pas nahi ja sakta hn 
+
+bilkul isi tarha 
+
+computer ----------  internet --------- computer
+
+
+
+EK AUR EXAMPLE :
+
+tum WhatsApp use krte hon 
+
+tum friend ko hello bhejte hon 
+
+Question 
+
+message kaise gya ? 
+
+phone se directly ?
+
+NAHI 
+
+phele internet use hoa 
+
+
+flow
+
+Your Phone
+     ↓
+ Internet
+     ↓
+WhatsApp Server
+     ↓
+ Internet
+     ↓
+Friend Phone
+
+
+
+INTERNET ACTUALLY HN KIYA ?
+
+internet koi ek machine nahi hn 
+
+ya koi ek company bhi nahi hn 
+
+ye aik cable bhi nahi hn 
+
+internet bhot sare 
+
+servers
+
+router
+
+cables
+
+satellites
+
+data centers
+
+ko mila kr bana hn 
+
+ye sab mil kr information ko ek jagah se dusri jagah behjte hn 
+
+
+
+ NETWORK KYA HN ?
+
+
+do ya do se zyada devices ka connected hona 
+
+Example 
+
+Agar
+
+laptop + printer 
+
+connected hain 
+
+to ye network hn 
+
+
+agar
+
+100 computers
+
+connected hain 
+
+to ye bhi network hain 
+
+agar
+
+puri dunniya ke computers 
+
+connected hain 
+
+to ye internet hain 
+
+
+
+
+INTERNET AUR WIFI SAME CHEEZ HAIN ? 
+
+
+NAHI ❌
+
+WIFI :
+	 sirf aik wireless tariqa hn internet ko tumhare devices tak lane ka 
+
+
+
+INTERNET :
+	    actual service hai jo data ko duniya bhar main travel krwati hn 
+
+Example : 
+	    agar ghar main wifi - router hain lekin usmain internet connection nahi hn, to wifi signal to dikhegea but websites open nahi hongi 
+
+isliye:
+	wifi internet nahi hn . wifi internet use krne ka ek medium hn 
+
+
+
+
+MERN Developer Ke Liye Internet Kyun Zaroori Hai?
+
+Agar tum MERN Stack seekh rahe ho, to internet ko samajhna bahut zaroori hai.
+
+Jab user website open karta hai:
+
+Browser request bhejta hai.
+Internet us request ko server tak le jata hai.
+Server data process karta hai.
+Internet response wapas browser tak laata hai.
+Browser user ko website dikha deta hai.
+
+Isi flow ko samajhne ke baad hi tum Node.js, Express aur APIs ko aasani se samajh paoge.
+
+
+INTERVIEW ANSWER 
+
+
+WHAT IS INTERNET ?
+
+
+internet duniya ka sab se bara network hain jo millions aur billions devices kko connect krta hain . iska main purpose information ko ek device se dusri device tak bhejna aur receive krna hai. jab hum website open karte hain, email bhejte hain, WhatsApp use karte hain , youtube  dekhte hain, to ye sab internet ki mada se hota hain . simple words mein internet is a network of networks.
+
+
+
+
+Common interview questions: 
+
+
+Q1: Internet aur Network mein kya difference hai?
+
+Answer:
+
+Network sirf kuch devices ka connection hota hai, jabke Internet duniya bhar ke millions networks ka connection hai.
+
+Q2: Kya Internet aur Wi-Fi same hain?
+
+Answer:
+
+Nahi. Wi-Fi ek wireless technology hai jo internet ko device tak pohanchati hai, jabke Internet actual global network hai.
+
+Q3: Internet ka main kaam kya hai?
+
+Answer:
+
+Ek device se doosre device tak data ko send aur receive karna.
+
+
+
+
+
+
+		
+
+
+
+
