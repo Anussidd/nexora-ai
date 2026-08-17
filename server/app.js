@@ -9,11 +9,17 @@ const authRoutes = require("./routes/authRoutes");
 const profileRoutes = require("./routes/profileRoutes");
 const chatRoutes = require("./routes/chatRoutes");
 const messageRoutes = require("./routes/messageRoutes");
-// const pdfRoutes = require("./routes/pdfRoutes");
 
 app.use("/api/auth", authRoutes);
 app.use("/api", profileRoutes);
 app.use("/api", chatRoutes);
 app.use("/api", messageRoutes);
-// app.use("/api/pdf", pdfRoutes);
+app.get("/", (req, res) => {
+    res.json({
+        success: true,
+        message: "Nexora AI Backend is running 🚀"
+    });
+});
+
+
 module.exports = app;
